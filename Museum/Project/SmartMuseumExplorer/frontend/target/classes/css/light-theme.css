@@ -1,0 +1,87 @@
+/* Light Theme */
+.root {
+    -primary-bg: #F8F9FA;
+    -card-bg: #FFFFFF;
+    -card-bg-hover: #EAF4FF;
+    -nav-bg: #F0F4FA;
+    -accent: #7C6B3A;
+    -accent-light: #9E8A4E;
+    -text-primary: #333333;
+    -text-secondary: #666666;
+    -border-color: #7C6B3A;
+    -btn-primary-bg: #F3E8FF;
+    -btn-primary-text: #5B21B6;
+    -fx-font-family: 'Segoe UI', 'Roboto', 'Helvetica', sans-serif;
+}
+
+/* Backgrounds */
+.bg-primary { -fx-background-color: -primary-bg; }
+.bg-card { -fx-background-color: -card-bg; }
+.bg-card-hover { -fx-background-color: -card-bg-hover; }
+
+/* Text Colors */
+.text-primary { -fx-text-fill: -text-primary; }
+.text-secondary { -fx-text-fill: -text-secondary; }
+.text-accent { -fx-text-fill: -accent; }
+
+/* Borders */
+.border-accent { -fx-border-color: -border-color; }
+
+/* Common UI Elements */
+.card {
+    -fx-background-color: -card-bg;
+    -fx-background-radius: 4;
+    -fx-border-color: #E2E8F0;
+    -fx-border-radius: 4;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, #00000018, 8, 0, 0, 2);
+}
+
+.card:hover {
+    -fx-background-color: -card-bg-hover;
+    -fx-border-color: -accent;
+    -fx-border-width: 1.5;
+    -fx-effect: dropshadow(gaussian, #00000044, 16, 0.2, 0, 0);
+}
+
+.btn-primary {
+    -fx-background-color: -accent;
+    -fx-text-fill: -card-bg;
+    -fx-font-weight: bold;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: -accent-light;
+    -fx-effect: dropshadow(gaussian, -accent, 10, 0.2, 0, 0);
+}
+
+.btn-outline {
+    -fx-background-color: transparent;
+    -fx-text-fill: -accent;
+    -fx-border-color: -border-color;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+}
+
+.btn-outline:hover {
+    -fx-background-color: -accent;
+    -fx-text-fill: -card-bg;
+}
+
+.top-bar {
+    -fx-background-color: #F0F4FA;
+    -fx-border-color: #D1E3F8;
+    -fx-border-width: 0 0 1 0;
+}
+
+.input-field {
+    -fx-background-color: -primary-bg;
+    -fx-text-fill: -text-primary;
+    -fx-border-color: -border-color;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-prompt-text-fill: -text-secondary;
+}

@@ -1,0 +1,22 @@
+=== HOW TO REPLACE THE BACKGROUND MUSIC ===
+
+The project expects: background_music.mp3
+Location: frontend/src/main/resources/audio/background_music.mp3
+
+To use the YouTube audio (https://youtu.be/bU6l05I5rL0):
+
+  Option 1 — Using yt-dlp (recommended):
+    1. Install yt-dlp: pip install yt-dlp
+    2. Run:
+         yt-dlp -x --audio-format mp3 -o "background_music.mp3" https://youtu.be/bU6l05I5rL0
+    3. Move the resulting background_music.mp3 to this folder.
+
+  Option 2 — Manual:
+    1. Download the audio from YouTube using any audio downloader.
+    2. Convert to MP3 if needed (using Audacity, ffmpeg, etc.).
+    3. Rename the file to background_music.mp3 and place it here.
+
+NOTE: The original background_music.wav is still included as a fallback.
+      If background_music.mp3 is not found, the player will use the .wav file.
+
+After placing the file, rebuild and run the project as normal.

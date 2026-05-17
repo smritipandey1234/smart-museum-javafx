@@ -1,0 +1,14 @@
+/* Dark Theme */
+.root {
+    -primary-bg: #0F172A;
+    -card-bg: #1E293B;
+    -card-bg-hover: #334155;
+    -nav-bg: #0B1120;
+    -accent: #38BDF8;
+    -accent-light: #7DD3FC;
+    -text-primary: #F8FAFC;
+    -text-secondary: #94A3B8;
+    -border-color: #334155;
+    -btn-primary-bg: #0284C7;
+    -btn-primary-text: #FFFFFF;
+}
